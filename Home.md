@@ -1,4 +1,4 @@
-###  M2: Desenvolupament
+###  M2: Desenvolupament d'elements de programació per la gestió de sistemes
 
 
 HTML: Es un llenguatge només de presentacions web. No es interactiu
